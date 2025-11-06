@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Tugas 01</string>
+
+    <string name="category_apps">APPS</string>
+    <string name="category_games">GAMES</string>
+    <string name="category_movies">MOVIES &amp; TV</string> <string name="category_music">MUSIC</string>
+    <string name="category_books">BOOKS</string>
+    <string name="category_news">NEWS</string>
+
+    <string name="section_popular">Popular Apps + Games</string>
+    <string name="section_new_update">New + Update Game</string>
+    <string name="action_more">MORE</string>
+
+    <string name="app_mobile_legend">Mobile Legend</string>
+    <string name="racing_master">Racing Master</string>
+    <string name="delta_force">Delta Force</string>
+    <string name="pubg">PUBG</string>
+    <string name="efootball">eFootball</string>
+
+    <string name="app_tiktok">TikTok</string>
+    <string name="app_whatsapp">WhatsApp</string>
+    <string name="app_dana">DANA</string>
+    <string name="app_instagram">Instagram</string>
+    <string name="app_telegram">Telegram</string>
+    <string name="app_delta_force" />
+</resources>

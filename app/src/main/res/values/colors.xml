@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="app_background">#FFFFFFFF</color> <color name="text_dark">#FF000000</color>
+    <color name="text_grey">#FFB0B0B0</color>
+
+    <color name="cat_apps_green">#FF34A853</color>
+    <color name="cat_games_green_light">#FF689F38</color>
+    <color name="cat_movies_pink">#FFD63C6F</color>
+    <color name="cat_music_orange">#FFEF6C00</color>
+    <color name="cat_books_blue">#FF3C85F6</color>
+    <color name="cat_news_dark_blue">#FF334B9C</color>
+
+    <color name="cat_apps_green_dark">#FF1F6D36</color>
+    <color name="cat_games_green_light_dark">#FF6EA32C</color>
+    <color name="cat_movies_pink_dark">#FF9E2651</color>
+    <color name="cat_music_orange_dark">#FFB85915</color>
+    <color name="cat_books_blue_dark">#FF2A63C0</color>
+    <color name="cat_news_dark_blue_dark">#FF20316D</color>
+</resources>
